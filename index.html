@@ -222,7 +222,7 @@
     <!-- PREINSCRIPCIÓN -->
     <section class="section pre-registration" id="preinscripcion">
       <h2><i class="fa-solid fa-user-plus"></i> Preinscribite y empezá tu camino</h2>
-      <form class="pre-form">
+      <form class="pre-form" action="https://formsubmit.co/fabiangeloni@gmail.com" method="POST"></form>
         <input type="text" placeholder="Nombre del emprendimiento" required />
         <input type="text" placeholder="Rubro o productos" required />
         <input type="email" placeholder="Email de contacto" required />
@@ -233,6 +233,8 @@
           Acepto los términos y condiciones
         </label>
         <button type="submit" class="btn-main"><i class="fa-solid fa-paper-plane"></i> Enviar preinscripción</button>
+        <input type="hidden" name="_next" value="https://microemprendedores.com.ar/gracias.html"> <!-- redirige después de enviar -->
+            <input type="hidden" name="_captcha" value="false"> <!-- desactiva CAPTCHA -->
       </form>
       <div class="countdown" aria-live="polite" aria-atomic="true">
         Preinscripción abierta por: <span id="countdown-timer">Cargando...</span>
